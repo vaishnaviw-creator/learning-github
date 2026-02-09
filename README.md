@@ -1,2 +1,13 @@
-# learning-github
-Exploring ideas and turning them into simple, working code.
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>My First Web Page</title>
+</head>
+<body>
+
+ <h1>Hello World!</h1>
+ <p>this is my first HTML page.</p>
+
+</body>
+</html>
